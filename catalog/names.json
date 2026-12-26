@@ -1,0 +1,1638 @@
+{
+  "description": "依据所列资料独立整理的简短中文说明；争议词源保留不确定性，SSA 热度另行计算。",
+  "sources": [
+    {
+      "id": "btn-alex",
+      "title": "Behind the Name · Alex",
+      "url": "https://www.behindthename.com/name/alex",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-alexander",
+      "title": "Behind the Name · Alexander",
+      "url": "https://www.behindthename.com/name/alexander",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-amalia",
+      "title": "Behind the Name · Amalia",
+      "url": "https://www.behindthename.com/name/amalia",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-amelia",
+      "title": "Behind the Name · Amelia",
+      "url": "https://www.behindthename.com/name/amelia",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-arthur",
+      "title": "Behind the Name · Arthur",
+      "url": "https://www.behindthename.com/name/arthur",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-athena",
+      "title": "Behind the Name · Athena",
+      "url": "https://www.behindthename.com/name/athena",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-aurora",
+      "title": "Behind the Name · Aurora",
+      "url": "https://www.behindthename.com/name/aurora",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-charles",
+      "title": "Behind the Name · Charles",
+      "url": "https://www.behindthename.com/name/charles",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-charlie",
+      "title": "Behind the Name · Charlie",
+      "url": "https://www.behindthename.com/name/charlie",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-charlotte",
+      "title": "Behind the Name · Charlotte",
+      "url": "https://www.behindthename.com/name/charlotte",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-daphne",
+      "title": "Behind the Name · Daphne",
+      "url": "https://www.behindthename.com/name/daphne",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-elizabeth",
+      "title": "Behind the Name · Elizabeth",
+      "url": "https://www.behindthename.com/name/elizabeth",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-emma",
+      "title": "Behind the Name · Emma",
+      "url": "https://www.behindthename.com/name/emma",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-henry",
+      "title": "Behind the Name · Henry",
+      "url": "https://www.behindthename.com/name/henry",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-iris",
+      "title": "Behind the Name · Iris",
+      "url": "https://www.behindthename.com/name/iris",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-jack",
+      "title": "Behind the Name · Jack",
+      "url": "https://www.behindthename.com/name/jack",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-leo",
+      "title": "Behind the Name · Leo",
+      "url": "https://www.behindthename.com/name/leo",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-liam",
+      "title": "Behind the Name · Liam",
+      "url": "https://www.behindthename.com/name/liam",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-noah-1",
+      "title": "Behind the Name · Noah 1",
+      "url": "https://www.behindthename.com/name/noah-1",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-noah-2",
+      "title": "Behind the Name · Noah 2",
+      "url": "https://www.behindthename.com/name/noah-2",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-oliver",
+      "title": "Behind the Name · Oliver",
+      "url": "https://www.behindthename.com/name/oliver",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-olivia",
+      "title": "Behind the Name · Olivia",
+      "url": "https://www.behindthename.com/name/olivia",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-sophia",
+      "title": "Behind the Name · Sophia",
+      "url": "https://www.behindthename.com/name/sophia",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-theo",
+      "title": "Behind the Name · Theo",
+      "url": "https://www.behindthename.com/name/theo",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-theodore",
+      "title": "Behind the Name · Theodore",
+      "url": "https://www.behindthename.com/name/theodore",
+      "accessed_on": "2026-12-26"
+    },
+    {
+      "id": "btn-william",
+      "title": "Behind the Name · William",
+      "url": "https://www.behindthename.com/name/william",
+      "accessed_on": "2026-12-26"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "Emma",
+      "summary": "源于日耳曼名字中的词素，后来成为独立名字，也有英国王室和文学背景。",
+      "sources": [
+        "btn-emma"
+      ],
+      "origins": [
+        {
+          "language": "日耳曼语",
+          "root": "irmin / ermun",
+          "meaning": "整体、伟大",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-emma"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Emmy",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-emma"
+        },
+        {
+          "name": "Ema",
+          "kind": "variant",
+          "notes": "其他语言中的拼写形式",
+          "source": "btn-emma"
+        }
+      ],
+      "stories": [
+        {
+          "category": "literature",
+          "title": "英国历史与小说",
+          "body": "诺曼底的 Emma 将这个名字带到英格兰；简·奥斯汀的《Emma》也使用它。",
+          "source": "btn-emma"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "germanic",
+          "source": "btn-emma",
+          "notes": ""
+        },
+        {
+          "tag": "short_form",
+          "source": "btn-emma",
+          "notes": ""
+        },
+        {
+          "tag": "royalty",
+          "source": "btn-emma",
+          "notes": ""
+        },
+        {
+          "tag": "literature",
+          "source": "btn-emma",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Olivia",
+      "summary": "具有文学背景的名字，通常与拉丁语的“橄榄”联系；具体形成路径有不同解释。",
+      "sources": [
+        "btn-olivia"
+      ],
+      "origins": [
+        {
+          "language": "拉丁语／英语",
+          "root": "oliva",
+          "meaning": "通常联系“橄榄、橄榄树”",
+          "notes": "可能来自 Oliva、Oliver 或直接来自拉丁词，不能简单等同于“和平”。",
+          "certainty": "uncertain",
+          "source": "btn-olivia"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Oliva",
+          "kind": "variant",
+          "notes": "相关历史形式",
+          "source": "btn-olivia"
+        }
+      ],
+      "stories": [
+        {
+          "category": "literature",
+          "title": "《第十二夜》",
+          "body": "Olivia 是莎士比亚《第十二夜》中的角色。",
+          "source": "btn-olivia"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "latin",
+          "source": "btn-olivia",
+          "notes": ""
+        },
+        {
+          "tag": "literature",
+          "source": "btn-olivia",
+          "notes": ""
+        },
+        {
+          "tag": "nature",
+          "source": "btn-olivia",
+          "notes": "常与拉丁语“橄榄”联系；具体形成路径有争议。"
+        },
+        {
+          "tag": "uncertain",
+          "source": "btn-olivia",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Sophia",
+      "summary": "来自希腊语的“智慧”，流传于多种欧洲语言。",
+      "sources": [
+        "btn-sophia"
+      ],
+      "origins": [
+        {
+          "language": "希腊语",
+          "root": "sophia / σοφία",
+          "meaning": "智慧",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-sophia"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Sofia",
+          "kind": "variant",
+          "notes": "常见拼写变体",
+          "source": "btn-sophia"
+        }
+      ],
+      "stories": [
+        {
+          "category": "usage",
+          "title": "圣智的文化背景",
+          "body": "Hagia Sophia 的原意是“神圣智慧”，不一定是在纪念某个名叫 Sophia 的人。",
+          "source": "btn-sophia"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "greek",
+          "source": "btn-sophia",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Liam",
+      "summary": "William 的爱尔兰语简短形式，如今也独立用作正式名字。",
+      "sources": [
+        "btn-liam",
+        "btn-william"
+      ],
+      "origins": [
+        {
+          "language": "爱尔兰语；更早可追溯日耳曼语",
+          "root": "William → willo + helm",
+          "meaning": "沿 William 分支：意愿与保护",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-william"
+        }
+      ],
+      "relations": [
+        {
+          "name": "William",
+          "kind": "short_form_of",
+          "notes": "爱尔兰语简短形式",
+          "source": "btn-liam"
+        }
+      ],
+      "stories": [
+        {
+          "category": "usage",
+          "title": "从简称到正式名字",
+          "body": "Liam 最初与 William 相关，现在在多个语言环境中作为独立名字使用。",
+          "source": "btn-liam"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "irish",
+          "source": "btn-liam",
+          "notes": ""
+        },
+        {
+          "tag": "germanic",
+          "source": "btn-william",
+          "notes": "依据档案中已说明的完整名字／词源分支。"
+        },
+        {
+          "tag": "short_form",
+          "source": "btn-liam",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "William",
+      "summary": "经诺曼人传播到英格兰的传统名字，词根与意愿和保护有关。",
+      "sources": [
+        "btn-william"
+      ],
+      "origins": [
+        {
+          "language": "日耳曼语，经诺曼法语传播",
+          "root": "willo + helm",
+          "meaning": "意愿、愿望 + 头盔、保护",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-william"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Will",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-william"
+        },
+        {
+          "name": "Bill",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-william"
+        },
+        {
+          "name": "Billy",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-william"
+        },
+        {
+          "name": "Willie",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-william"
+        },
+        {
+          "name": "Willy",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-william"
+        },
+        {
+          "name": "Willa",
+          "kind": "feminine_form",
+          "notes": "对应女性名",
+          "source": "btn-william"
+        },
+        {
+          "name": "Wilhelm",
+          "kind": "variant",
+          "notes": "日耳曼语名字形式",
+          "source": "btn-william"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "诺曼征服",
+          "body": "征服者威廉在 11 世纪成为英格兰国王之后，这个名字广泛流行。",
+          "source": "btn-william"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "germanic",
+          "source": "btn-william",
+          "notes": ""
+        },
+        {
+          "tag": "royalty",
+          "source": "btn-william",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Theodore",
+      "summary": "来自希腊语，通常解释为“神的礼物”；Theo 和 Teddy 都是常见昵称。",
+      "sources": [
+        "btn-theodore"
+      ],
+      "origins": [
+        {
+          "language": "古希腊语",
+          "root": "theos + doron",
+          "meaning": "神的礼物",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-theodore"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Theo",
+          "kind": "diminutive",
+          "notes": "常见简短形式",
+          "source": "btn-theodore"
+        },
+        {
+          "name": "Teddy",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-theodore"
+        },
+        {
+          "name": "Theodora",
+          "kind": "feminine_form",
+          "notes": "对应女性名",
+          "source": "btn-theodore"
+        },
+        {
+          "name": "Ted",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-theodore"
+        },
+        {
+          "name": "Teddie",
+          "kind": "diminutive",
+          "notes": "昵称拼写形式",
+          "source": "btn-theodore"
+        },
+        {
+          "name": "Theodor",
+          "kind": "variant",
+          "notes": "德语等语言的形式",
+          "source": "btn-theodore"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "历史人物",
+          "body": "多位基督教圣徒使用过这个名字，美国总统 Theodore Roosevelt 也是著名使用者。",
+          "source": "btn-theodore"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "greek",
+          "source": "btn-theodore",
+          "notes": ""
+        },
+        {
+          "tag": "religion",
+          "source": "btn-theodore",
+          "notes": "希腊语词根含义为“神的礼物”，并有圣徒传统；不是圣经人物标签。"
+        }
+      ]
+    },
+    {
+      "name": "Theo",
+      "summary": "可以是 Theodore、Theobald 等名字的简称，不能只凭拼写认定它的完整词源。",
+      "sources": [
+        "btn-theo",
+        "btn-theodore"
+      ],
+      "origins": [
+        {
+          "language": "英语等；依完整名字而异",
+          "root": "Theodore 分支：theos + doron",
+          "meaning": "若来自 Theodore，则关联“神的礼物”",
+          "notes": "含义需结合家庭实际选择的完整名字。",
+          "certainty": "supported",
+          "source": "btn-theodore"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Theodore",
+          "kind": "short_form_of",
+          "notes": "一种常见来源",
+          "source": "btn-theo"
+        },
+        {
+          "name": "Theobald",
+          "kind": "short_form_of",
+          "notes": "另一个可能的完整名字",
+          "source": "btn-theo"
+        }
+      ],
+      "stories": [
+        {
+          "category": "usage",
+          "title": "简称的多条路径",
+          "body": "Theo 并不只对应 Theodore；也可能来自 Theobald 或其他以 Theo 开头的名字。",
+          "source": "btn-theo"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "short_form",
+          "source": "btn-theo",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Alexander",
+      "summary": "源于希腊语 Alexandros，具有“保护人们”的含义，也有著名的历史背景。",
+      "sources": [
+        "btn-alexander"
+      ],
+      "origins": [
+        {
+          "language": "古希腊语，经拉丁化传播",
+          "root": "alexo + aner / andros",
+          "meaning": "保护、帮助 + 人、男子",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-alexander"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Alex",
+          "kind": "diminutive",
+          "notes": "常用简短形式",
+          "source": "btn-alexander"
+        },
+        {
+          "name": "Alexandra",
+          "kind": "feminine_form",
+          "notes": "对应女性名",
+          "source": "btn-alexander"
+        },
+        {
+          "name": "Alec",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-alexander"
+        },
+        {
+          "name": "Lex",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-alexander"
+        },
+        {
+          "name": "Xander",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-alexander"
+        },
+        {
+          "name": "Aleksander",
+          "kind": "variant",
+          "notes": "挪威语、丹麦语等的形式",
+          "source": "btn-alexander"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "亚历山大大帝",
+          "body": "马其顿的亚历山大大帝使这个名字广为人知，后来的欧洲传奇也传播了它。",
+          "source": "btn-alexander"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "greek",
+          "source": "btn-alexander",
+          "notes": ""
+        },
+        {
+          "tag": "royalty",
+          "source": "btn-alexander",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Alex",
+      "summary": "Alexander、Alexandra 等名字的简短形式，男女都可以使用。",
+      "sources": [
+        "btn-alex",
+        "btn-alexander"
+      ],
+      "origins": [
+        {
+          "language": "依完整名字；常见为古希腊语分支",
+          "root": "Alexander 分支：alexo + andros",
+          "meaning": "沿 Alexander 分支：保护人们",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-alexander"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Alexander",
+          "kind": "short_form_of",
+          "notes": "男性完整形式之一",
+          "source": "btn-alex"
+        },
+        {
+          "name": "Alexandra",
+          "kind": "short_form_of",
+          "notes": "女性完整形式之一",
+          "source": "btn-alex"
+        }
+      ],
+      "stories": [
+        {
+          "category": "usage",
+          "title": "不局限于一个完整名字",
+          "body": "Alex 可由多种 Alex 开头的名字缩短而来，具体含义需要看所对应的完整名字。",
+          "source": "btn-alex"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "greek",
+          "source": "btn-alexander",
+          "notes": "依据档案中已说明的完整名字／词源分支。"
+        },
+        {
+          "tag": "short_form",
+          "source": "btn-alex",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Charlotte",
+      "summary": "Charles 的法语女性昵称形式，后来发展为独立名字。",
+      "sources": [
+        "btn-charlotte",
+        "btn-charles"
+      ],
+      "origins": [
+        {
+          "language": "法语；更早可追溯日耳曼语",
+          "root": "Charles / Karl",
+          "meaning": "沿 Charles 分支：人、男子",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-charles"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Charles",
+          "kind": "masculine_form",
+          "notes": "法语女性形式",
+          "source": "btn-charlotte"
+        },
+        {
+          "name": "Lottie",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-charlotte"
+        },
+        {
+          "name": "Charlie",
+          "kind": "diminutive",
+          "notes": "也用作昵称",
+          "source": "btn-charlotte"
+        }
+      ],
+      "stories": [
+        {
+          "category": "literature",
+          "title": "文学中的 Charlotte",
+          "body": "《简·爱》的作者 Charlotte Brontë，以及《夏洛的网》中的蜘蛛，都使用这个名字。",
+          "source": "btn-charlotte"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "french",
+          "source": "btn-charlotte",
+          "notes": ""
+        },
+        {
+          "tag": "germanic",
+          "source": "btn-charles",
+          "notes": "依据档案中已说明的完整名字／词源分支。"
+        },
+        {
+          "tag": "short_form",
+          "source": "btn-charlotte",
+          "notes": ""
+        },
+        {
+          "tag": "royalty",
+          "source": "btn-charlotte",
+          "notes": ""
+        },
+        {
+          "tag": "literature",
+          "source": "btn-charlotte",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Charles",
+      "summary": "英语和法语中的传统名字，通常追溯到日耳曼语 Karl，也有其他词源解释。",
+      "sources": [
+        "btn-charles"
+      ],
+      "origins": [
+        {
+          "language": "日耳曼语，经拉丁语和法语传播",
+          "root": "Karl / karlaz",
+          "meaning": "通常解释为“人、男子”",
+          "notes": "另有联系日耳曼语“军队”词素的解释。",
+          "certainty": "supported",
+          "source": "btn-charles"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Charlie",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-charles"
+        },
+        {
+          "name": "Charlotte",
+          "kind": "feminine_form",
+          "notes": "对应女性名",
+          "source": "btn-charles"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "欧洲王室",
+          "body": "Charles 在欧洲王室中长期使用，查理大帝的名字属于同一名字家族。",
+          "source": "btn-charles"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "germanic",
+          "source": "btn-charles",
+          "notes": ""
+        },
+        {
+          "tag": "royalty",
+          "source": "btn-charles",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Charlie",
+      "summary": "Charles 的昵称，也用作女性名字；现代可直接登记为正式名字。",
+      "sources": [
+        "btn-charlie",
+        "btn-charles"
+      ],
+      "origins": [
+        {
+          "language": "英语；经 Charles 追溯日耳曼语",
+          "root": "Charles / Karl",
+          "meaning": "沿 Charles 分支：人、男子",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-charles"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Charles",
+          "kind": "short_form_of",
+          "notes": "传统完整形式",
+          "source": "btn-charlie"
+        },
+        {
+          "name": "Charley",
+          "kind": "variant",
+          "notes": "拼写变体",
+          "source": "btn-charlie"
+        }
+      ],
+      "stories": [
+        {
+          "category": "literature",
+          "title": "人物和漫画",
+          "body": "喜剧演员 Charlie Chaplin 和《Peanuts》中的 Charlie Brown 都使用这个名字。",
+          "source": "btn-charlie"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "english",
+          "source": "btn-charlie",
+          "notes": ""
+        },
+        {
+          "tag": "germanic",
+          "source": "btn-charles",
+          "notes": "依据档案中已说明的完整名字／词源分支。"
+        },
+        {
+          "tag": "short_form",
+          "source": "btn-charlie",
+          "notes": ""
+        },
+        {
+          "tag": "literature",
+          "source": "btn-charlie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Amelia",
+      "summary": "Amalia 的变体；它与拼写相近的 Emilia 并非同一个词源。",
+      "sources": [
+        "btn-amelia",
+        "btn-amalia"
+      ],
+      "origins": [
+        {
+          "language": "日耳曼语，经欧洲语言传播",
+          "root": "amal",
+          "meaning": "不息、活力、勇敢",
+          "notes": "不要仅因读音相近，就把它和 Emilia 的词源合并。",
+          "certainty": "supported",
+          "source": "btn-amalia"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Amalia",
+          "kind": "variant",
+          "notes": "相关名字形式",
+          "source": "btn-amelia"
+        },
+        {
+          "name": "Millie",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-amelia"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "飞行先驱",
+          "body": "Amelia Earhart 是第一位独自驾驶飞机飞越大西洋的女性。",
+          "source": "btn-amelia"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "germanic",
+          "source": "btn-amelia",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Noah",
+      "summary": "同一英文拼写可以对应不同希伯来语名字：常见男性名与女性名的来源和含义并不相同。",
+      "sources": [
+        "btn-noah-1",
+        "btn-noah-2"
+      ],
+      "origins": [
+        {
+          "language": "希伯来语（男性名）",
+          "root": "Noaḥ / nuaḥ",
+          "meaning": "休息、安宁",
+          "notes": "不要把男性名的解释自动套用到所有同名使用者。",
+          "certainty": "supported",
+          "source": "btn-noah-1"
+        },
+        {
+          "language": "希伯来语（女性名）",
+          "root": "Noʿa",
+          "meaning": "运动、移动",
+          "notes": "《旧约》中西罗非哈的女儿之一，与男性 Noaḥ 的希伯来语拼写不同。",
+          "certainty": "supported",
+          "source": "btn-noah-2"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Noa",
+          "kind": "variant",
+          "notes": "女性希伯来语名字的一种拼写",
+          "source": "btn-noah-2"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "方舟故事",
+          "body": "男性 Noah 是《旧约》中建造方舟、在洪水后得到彩虹之约的人物。",
+          "source": "btn-noah-1"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "religion",
+          "source": "btn-noah-1",
+          "notes": ""
+        },
+        {
+          "tag": "biblical",
+          "source": "btn-noah-1",
+          "notes": "Noah 见于《旧约》；同一拼写的不同希伯来语名字在档案中分开说明。"
+        },
+        {
+          "tag": "hebrew",
+          "source": "btn-noah-1",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Oliver",
+      "summary": "经古法语 Olivier 传播的名字，其更早词源仍有不同解释。",
+      "sources": [
+        "btn-oliver"
+      ],
+      "origins": [
+        {
+          "language": "古法语；更早来源有争议",
+          "root": "Olivier / oliva（其中一种解释）",
+          "meaning": "可能联系“橄榄树”；也可能有日耳曼语来源",
+          "notes": "",
+          "certainty": "uncertain",
+          "source": "btn-oliver"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Ollie",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-oliver"
+        },
+        {
+          "name": "Olivier",
+          "kind": "variant",
+          "notes": "法语形式",
+          "source": "btn-oliver"
+        }
+      ],
+      "stories": [
+        {
+          "category": "literature",
+          "title": "《罗兰之歌》与《雾都孤儿》",
+          "body": "中世纪史诗中的 Olivier 和狄更斯小说中的 Oliver Twist 都让这个名字为人熟悉。",
+          "source": "btn-oliver"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "french",
+          "source": "btn-oliver",
+          "notes": ""
+        },
+        {
+          "tag": "literature",
+          "source": "btn-oliver",
+          "notes": ""
+        },
+        {
+          "tag": "uncertain",
+          "source": "btn-oliver",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Henry",
+      "summary": "源于日耳曼语名字，经法语传入英语，通常解释为“家园的统治者”。",
+      "sources": [
+        "btn-henry"
+      ],
+      "origins": [
+        {
+          "language": "日耳曼语，经法语传播",
+          "root": "heim + rih",
+          "meaning": "家园 + 统治者",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-henry"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Harry",
+          "kind": "variant",
+          "notes": "历史英语形式，也用作昵称",
+          "source": "btn-henry"
+        },
+        {
+          "name": "Hank",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-henry"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "英国王室",
+          "body": "诺曼人将相关法语形式带入英格兰；此后有多位英国国王使用 Henry。",
+          "source": "btn-henry"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "germanic",
+          "source": "btn-henry",
+          "notes": ""
+        },
+        {
+          "tag": "royalty",
+          "source": "btn-henry",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Elizabeth",
+      "summary": "可追溯到希伯来语 Elisheva，经希腊语传播，含义与神和誓言有关。",
+      "sources": [
+        "btn-elizabeth"
+      ],
+      "origins": [
+        {
+          "language": "希伯来语，经希腊语传播",
+          "root": "Elisheva：el + shava",
+          "meaning": "我的神是誓约",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-elizabeth"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Liz",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-elizabeth"
+        },
+        {
+          "name": "Beth",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-elizabeth"
+        },
+        {
+          "name": "Eliza",
+          "kind": "diminutive",
+          "notes": "常用昵称，也可独立作正式名",
+          "source": "btn-elizabeth"
+        },
+        {
+          "name": "Betty",
+          "kind": "diminutive",
+          "notes": "传统昵称",
+          "source": "btn-elizabeth"
+        },
+        {
+          "name": "Lizzie",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-elizabeth"
+        },
+        {
+          "name": "Libby",
+          "kind": "diminutive",
+          "notes": "常用昵称",
+          "source": "btn-elizabeth"
+        },
+        {
+          "name": "Elisabeth",
+          "kind": "variant",
+          "notes": "常见拼写形式",
+          "source": "btn-elizabeth"
+        }
+      ],
+      "stories": [
+        {
+          "category": "history",
+          "title": "宗教与王室传统",
+          "body": "《新约》中施洗约翰的母亲名为 Elizabeth；伊丽莎白一世和二世也使用这个名字。",
+          "source": "btn-elizabeth"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "religion",
+          "source": "btn-elizabeth",
+          "notes": ""
+        },
+        {
+          "tag": "biblical",
+          "source": "btn-elizabeth",
+          "notes": "Elizabeth 见于《新约》，是施洗约翰的母亲。"
+        },
+        {
+          "tag": "hebrew",
+          "source": "btn-elizabeth",
+          "notes": ""
+        },
+        {
+          "tag": "royalty",
+          "source": "btn-elizabeth",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Jack",
+      "summary": "从中世纪英语 John 的昵称演化而来，如今也经常是独立正式名字。",
+      "sources": [
+        "btn-jack"
+      ],
+      "origins": [
+        {
+          "language": "中世纪英语",
+          "root": "Jankin / Jackin → John",
+          "meaning": "John 的昵称形式，含义需继续追溯 John",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-jack"
+        }
+      ],
+      "relations": [
+        {
+          "name": "John",
+          "kind": "short_form_of",
+          "notes": "历史上由 John 的昵称演化而来",
+          "source": "btn-jack"
+        },
+        {
+          "name": "Jackie",
+          "kind": "diminutive",
+          "notes": "常见昵称",
+          "source": "btn-jack"
+        }
+      ],
+      "stories": [
+        {
+          "category": "literature",
+          "title": "民间故事",
+          "body": "英语童话《杰克与魔豆》和多首传统童谣都使用 Jack 这个名字。",
+          "source": "btn-jack"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "english",
+          "source": "btn-jack",
+          "notes": ""
+        },
+        {
+          "tag": "short_form",
+          "source": "btn-jack",
+          "notes": ""
+        },
+        {
+          "tag": "literature",
+          "source": "btn-jack",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Leo",
+      "summary": "拉丁语中意为“狮子”，既可独立使用，也可能是较长名字的简称。",
+      "sources": [
+        "btn-leo"
+      ],
+      "origins": [
+        {
+          "language": "拉丁语",
+          "root": "leo",
+          "meaning": "狮子",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-leo"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Leonard",
+          "kind": "short_form_of",
+          "notes": "仅是可能来源之一，Leo 也可独立使用",
+          "source": "btn-leo"
+        },
+        {
+          "name": "Leon",
+          "kind": "variant",
+          "notes": "同源名字",
+          "source": "btn-leo"
+        }
+      ],
+      "stories": [
+        {
+          "category": "usage",
+          "title": "独立名字与简称",
+          "body": "Leo 在早期基督教传统中已使用；有时也作为 Leonard 等较长名字的简短形式。",
+          "source": "btn-leo"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "latin",
+          "source": "btn-leo",
+          "notes": ""
+        },
+        {
+          "tag": "nature",
+          "source": "btn-leo",
+          "notes": ""
+        },
+        {
+          "tag": "short_form",
+          "source": "btn-leo",
+          "notes": "既可独立使用，也可能是 Leonard 等名字的简称。"
+        }
+      ]
+    },
+    {
+      "name": "Iris",
+      "summary": "希腊语中意为“彩虹”，也让人联想到鸢尾花和眼睛的虹膜。",
+      "sources": [
+        "btn-iris"
+      ],
+      "origins": [
+        {
+          "language": "古希腊语",
+          "root": "iris / ἶρις",
+          "meaning": "彩虹",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-iris"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Iiris",
+          "kind": "variant",
+          "notes": "芬兰语拼写形式",
+          "source": "btn-iris"
+        }
+      ],
+      "stories": [
+        {
+          "category": "mythology",
+          "title": "彩虹女神",
+          "body": "希腊神话中的 Iris 是彩虹女神，也是众神的信使。",
+          "source": "btn-iris"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "greek",
+          "source": "btn-iris",
+          "notes": ""
+        },
+        {
+          "tag": "greek_myth",
+          "source": "btn-iris",
+          "notes": ""
+        },
+        {
+          "tag": "nature",
+          "source": "btn-iris",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "summary": "源自希腊神话中的雅典娜；她与智慧有关，但名字本身的字面词义并不确定。",
+      "sources": [
+        "btn-athena"
+      ],
+      "origins": [
+        {
+          "language": "古希腊语；更早词源未定",
+          "root": "Athena / Ἀθηνᾶ",
+          "meaning": "字面含义尚未确定",
+          "notes": "“智慧女神”是神话身份，不等于词根直接意为“智慧”。",
+          "certainty": "uncertain",
+          "source": "btn-athena"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Athene",
+          "kind": "variant",
+          "notes": "神话名字的另一种形式",
+          "source": "btn-athena"
+        }
+      ],
+      "stories": [
+        {
+          "category": "mythology",
+          "title": "雅典的守护女神",
+          "body": "雅典娜是智慧与战争女神，常与猫头鹰、橄榄树联系在一起。",
+          "source": "btn-athena"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "greek",
+          "source": "btn-athena",
+          "notes": ""
+        },
+        {
+          "tag": "greek_myth",
+          "source": "btn-athena",
+          "notes": ""
+        },
+        {
+          "tag": "uncertain",
+          "source": "btn-athena",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Aurora",
+      "summary": "来自拉丁语的“黎明”，也有罗马神话背景。",
+      "sources": [
+        "btn-aurora"
+      ],
+      "origins": [
+        {
+          "language": "拉丁语",
+          "root": "aurora",
+          "meaning": "黎明",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-aurora"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Aurore",
+          "kind": "variant",
+          "notes": "法语形式",
+          "source": "btn-aurora"
+        }
+      ],
+      "stories": [
+        {
+          "category": "mythology",
+          "title": "曙光女神",
+          "body": "Aurora 是罗马神话中的晨光女神；文艺复兴时期起偶见作为人名。",
+          "source": "btn-aurora"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "latin",
+          "source": "btn-aurora",
+          "notes": ""
+        },
+        {
+          "tag": "roman_myth",
+          "source": "btn-aurora",
+          "notes": ""
+        },
+        {
+          "tag": "nature",
+          "source": "btn-aurora",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Daphne",
+      "summary": "源于希腊语的“月桂树”，也带有古典神话背景。",
+      "sources": [
+        "btn-daphne"
+      ],
+      "origins": [
+        {
+          "language": "古希腊语",
+          "root": "daphne / δάφνη",
+          "meaning": "月桂树",
+          "notes": "",
+          "certainty": "supported",
+          "source": "btn-daphne"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Dafne",
+          "kind": "variant",
+          "notes": "意大利语、西班牙语等的形式",
+          "source": "btn-daphne"
+        }
+      ],
+      "stories": [
+        {
+          "category": "mythology",
+          "title": "达芙妮与月桂",
+          "body": "神话中，Daphne 为躲避 Apollo 的追逐而变成月桂树。",
+          "source": "btn-daphne"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "greek",
+          "source": "btn-daphne",
+          "notes": ""
+        },
+        {
+          "tag": "greek_myth",
+          "source": "btn-daphne",
+          "notes": ""
+        },
+        {
+          "tag": "nature",
+          "source": "btn-daphne",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "Arthur",
+      "summary": "以亚瑟王传说闻名；确切词源尚无定论，不能确定地翻译成“熊王”。",
+      "sources": [
+        "btn-arthur"
+      ],
+      "origins": [
+        {
+          "language": "凯尔特语或拉丁语来源，尚无定论",
+          "root": "artos（熊）或 Artorius 等假说",
+          "meaning": "字面含义不确定",
+          "notes": "“熊”相关词源与罗马家族名来源都是假说。",
+          "certainty": "uncertain",
+          "source": "btn-arthur"
+        }
+      ],
+      "relations": [],
+      "stories": [
+        {
+          "category": "literature",
+          "title": "亚瑟王传说",
+          "body": "Arthur 是不列颠传说中的国王，后世法语和英语文学继续扩展了他的故事。",
+          "source": "btn-arthur"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "literature",
+          "source": "btn-arthur",
+          "notes": ""
+        },
+        {
+          "tag": "uncertain",
+          "source": "btn-arthur",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": "religion",
+      "label": "宗教",
+      "category": "culture",
+      "description": "与圣经、宗教传统或神圣含义有明确关联；仅描述名字背景，不推断使用者的信仰。古典神话另设标签。"
+    },
+    {
+      "id": "biblical",
+      "label": "圣经",
+      "category": "culture",
+      "description": "名字本身见于圣经人物，而不只是后来有同名圣徒。"
+    },
+    {
+      "id": "greek_myth",
+      "label": "希腊神话",
+      "category": "culture",
+      "description": "见于希腊神话中的人物或神祇。"
+    },
+    {
+      "id": "roman_myth",
+      "label": "罗马神话",
+      "category": "culture",
+      "description": "见于罗马神话中的人物或神祇。"
+    },
+    {
+      "id": "literature",
+      "label": "文学典故",
+      "category": "culture",
+      "description": "有资料记录的小说、戏剧、童话或漫画角色关联，不代表由作者首创。"
+    },
+    {
+      "id": "royalty",
+      "label": "王室传统",
+      "category": "culture",
+      "description": "有明确王室或君主使用背景，不要求名字的字面含义与王室有关。"
+    },
+    {
+      "id": "nature",
+      "label": "自然意象",
+      "category": "culture",
+      "description": "含义或传统意象与植物、动物、彩虹、黎明等自然事物相关。"
+    },
+    {
+      "id": "germanic",
+      "label": "日耳曼语源",
+      "category": "language",
+      "description": "词源或已说明的名字分支可追溯到日耳曼语。"
+    },
+    {
+      "id": "greek",
+      "label": "希腊语源",
+      "category": "language",
+      "description": "已说明的名字形式或词根来自希腊语，更早的含义仍可能有争议。"
+    },
+    {
+      "id": "hebrew",
+      "label": "希伯来语源",
+      "category": "language",
+      "description": "词源可追溯到希伯来语；此语言标签本身不等于宗教标签。"
+    },
+    {
+      "id": "latin",
+      "label": "拉丁语源",
+      "category": "language",
+      "description": "词根或传统词义与拉丁语相关；争议情况以档案说明为准。"
+    },
+    {
+      "id": "irish",
+      "label": "爱尔兰语形式",
+      "category": "language",
+      "description": "名字的已说明形式来自爱尔兰语，不等于所有使用者来自爱尔兰。"
+    },
+    {
+      "id": "french",
+      "label": "法语形式",
+      "category": "language",
+      "description": "名字形成或传播路径中有明确的法语形式。"
+    },
+    {
+      "id": "english",
+      "label": "英语形式",
+      "category": "language",
+      "description": "已说明的简称或形式形成于英语，不表示更早词根一定是英语。"
+    },
+    {
+      "id": "short_form",
+      "label": "简称／昵称",
+      "category": "form",
+      "description": "由其他名字缩短、昵称化形成，或可以用作较长名字的简称，也可能独立作为正式名。"
+    },
+    {
+      "id": "uncertain",
+      "label": "词源有争议",
+      "category": "research",
+      "description": "词根或更早形成路径尚无定论，不能将一种解释当作唯一事实。"
+    }
+  ]
+}
