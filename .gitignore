@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+babynames.db
+raw/
+data/
+charts/
+.DS_Store
